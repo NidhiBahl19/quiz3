@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Simple Quiz App</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="quiz-container">
+        <div id="hud">
+            <div id="hud-item">
+                <p class="hud-prefix">Score</p>
+                <h1 class="hud-main-text" id="score-text">0</h1>
+            </div>
+            <div id="hud-item">
+                <p class="hud-prefix">Time</p>
+                <h1 class="hud-main-text" id="timer">10</h1>
+            </div>
+        </div>
+        <div id="question-container">
+            <p id="question-text"></p>
+            <div id="answer-buttons" class="btn-grid">
+                <button class="btn"></button>
+                <button class="btn"></button>
+                <button class="btn"></button>
+                <button class="btn"></button>
+            </div>
+        </div>
+        <div id="result-container" class="hide">
+            <h2>Your Final Score: <span id="score"></span></h2>
+            <p>High Score: <span id="highscore-text"></span></p>
+            <button id="restart-btn">Restart</button>
+        </div>
+    </div>
+    <script src="script.js"></script>
+</body>
+</html>
